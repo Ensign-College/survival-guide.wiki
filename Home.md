@@ -1,4 +1,4 @@
 Welcome to the Survival guide wiki!
 
 ## Overview
-- [Build](https://github.com/Ensign-College/survival-guide/wiki/Build-locally)
+- [Build locally](https://github.com/Ensign-College/survival-guide/wiki/Build-locally)
